@@ -898,7 +898,7 @@
     "name": "v1_hashtag_medias_top",
     "path": "/v1/hashtag/medias/top",
     "method": "GET",
-    "description": "Get hashtag top medias",
+    "description": "Find Instagram posts and Reels ranked by hashtag relevance (compatibility route for /gql/hashtag/medias)",
     "parameters": [
       {
         "name": "name",
@@ -908,7 +908,7 @@
       {
         "name": "amount",
         "optional": true,
-        "description": "Number of items to return."
+        "description": "Legacy parameter accepted for compatibility. The upstream search controls the page size."
       },
       {
         "name": "cache_timeout",
@@ -922,7 +922,7 @@
     "name": "v1_hashtag_medias_top_chunk",
     "path": "/v1/hashtag/medias/top/chunk",
     "method": "GET",
-    "description": "Get hashtag top medias (chunked)",
+    "description": "Find Instagram posts and Reels ranked by hashtag relevance (compatibility route for /gql/hashtag/medias)",
     "parameters": [
       {
         "name": "name",
@@ -932,7 +932,7 @@
       {
         "name": "max_id",
         "optional": true,
-        "description": "Pagination cursor for the next chunk. You can obtain this value from the response to the previous request."
+        "description": "Legacy cursor. Omit it for a fresh search. Use /gql/hashtag/medias for the current contract."
       },
       {
         "name": "cache_timeout",
@@ -946,7 +946,7 @@
     "name": "v1_hashtag_medias_top_recent_chunk",
     "path": "/v1/hashtag/medias/top/recent/chunk",
     "method": "GET",
-    "description": "Get hashtag recent medias (chunked)",
+    "description": "Find Instagram posts and Reels ranked by hashtag relevance (compatibility route for /gql/hashtag/medias)",
     "parameters": [
       {
         "name": "name",
@@ -956,7 +956,7 @@
       {
         "name": "max_id",
         "optional": true,
-        "description": "Pagination cursor for the next chunk. You can obtain this value from the response to the previous request."
+        "description": "Legacy cursor. Omit it for a fresh search. Use /gql/hashtag/medias for the current contract."
       },
       {
         "name": "cache_timeout",
@@ -970,7 +970,7 @@
     "name": "v1_hashtag_medias_clips_chunk",
     "path": "/v1/hashtag/medias/clips/chunk",
     "method": "GET",
-    "description": "Get hashtag clips (chunked)",
+    "description": "Find Instagram posts and Reels ranked by hashtag relevance (compatibility route for /gql/hashtag/medias)",
     "parameters": [
       {
         "name": "name",
@@ -980,7 +980,7 @@
       {
         "name": "max_id",
         "optional": true,
-        "description": "Pagination cursor for the next chunk. You can obtain this value from the response to the previous request."
+        "description": "Legacy cursor. Omit it for a fresh search. Use /gql/hashtag/medias for the current contract."
       },
       {
         "name": "cache_timeout",
@@ -1051,7 +1051,7 @@
     "name": "v1_fbsearch_places",
     "path": "/v1/fbsearch/places",
     "method": "GET",
-    "description": "Search places",
+    "description": "Search Instagram places by name (compatibility route for /v2/location/search)",
     "parameters": [
       {
         "name": "query",
@@ -1080,7 +1080,7 @@
     "name": "v1_fbsearch_topsearch",
     "path": "/v1/fbsearch/topsearch",
     "method": "GET",
-    "description": "Top search",
+    "description": "Search Instagram top results (compatibility route for /gql/topsearch)",
     "parameters": [
       {
         "name": "query",
@@ -1286,7 +1286,7 @@
     "name": "v2_user_followers",
     "path": "/v2/user/followers",
     "method": "GET",
-    "description": "Get user followers list",
+    "description": "Get one page of Instagram followers",
     "parameters": [
       {
         "name": "user_id",
@@ -1296,7 +1296,7 @@
       {
         "name": "page_id",
         "optional": true,
-        "description": "Pagination cursor (use next_page_id from previous response)."
+        "description": "Use ig.next_page_id from a fresh response from this tool to load the next page."
       },
       {
         "name": "cache_timeout",
@@ -1679,7 +1679,7 @@
     "name": "v2_hashtag_medias_top",
     "path": "/v2/hashtag/medias/top",
     "method": "GET",
-    "description": "Get hashtag top medias",
+    "description": "Find Instagram posts and Reels ranked by hashtag relevance (compatibility route for /gql/hashtag/medias)",
     "parameters": [
       {
         "name": "name",
@@ -1689,7 +1689,7 @@
       {
         "name": "page_id",
         "optional": true,
-        "description": "Pagination cursor (next_page_id from previous response)"
+        "description": "Use ig.next_page_id from a fresh response from this tool to load the next page."
       },
       {
         "name": "cache_timeout",
@@ -1703,7 +1703,7 @@
     "name": "v2_hashtag_medias_recent",
     "path": "/v2/hashtag/medias/recent",
     "method": "GET",
-    "description": "Get hashtag recent medias",
+    "description": "Find Instagram posts and Reels ranked by hashtag relevance (compatibility route for /gql/hashtag/medias)",
     "parameters": [
       {
         "name": "name",
@@ -1713,7 +1713,7 @@
       {
         "name": "page_id",
         "optional": true,
-        "description": "Pagination cursor (next_page_id from previous response)"
+        "description": "Use ig.next_page_id from a fresh response from this tool to load the next page."
       },
       {
         "name": "cache_timeout",
@@ -1818,7 +1818,7 @@
     "name": "v2_fbsearch_places",
     "path": "/v2/fbsearch/places",
     "method": "GET",
-    "description": "Search places (locations)",
+    "description": "Search Instagram places by name (compatibility route for /v2/location/search)",
     "parameters": [
       {
         "name": "query",
@@ -1837,7 +1837,7 @@
     "name": "v2_fbsearch_topsearch",
     "path": "/v2/fbsearch/topsearch",
     "method": "GET",
-    "description": "Top search",
+    "description": "Search Instagram top results (compatibility route for /gql/topsearch)",
     "parameters": [
       {
         "name": "query",
@@ -1847,7 +1847,7 @@
       {
         "name": "next_max_id",
         "optional": true,
-        "description": "Use the next_max_id value from the previous response."
+        "description": "Legacy cursor. Omit it for a fresh search. Use /gql/topsearch for the current contract."
       },
       {
         "name": "cache_timeout",
@@ -1861,7 +1861,7 @@
     "name": "v2_fbsearch_reels",
     "path": "/v2/fbsearch/reels",
     "method": "GET",
-    "description": "Search reels (clips)",
+    "description": "Search Instagram top results that may include Reels (compatibility route for /gql/topsearch)",
     "parameters": [
       {
         "name": "query",
@@ -1871,7 +1871,7 @@
       {
         "name": "reels_max_id",
         "optional": true,
-        "description": "Cursor for the next page. Use the reels_max_id value from the previous response."
+        "description": "Legacy cursor. Omit it for a fresh search. Use /gql/topsearch for the current contract."
       },
       {
         "name": "cache_timeout",
@@ -1885,7 +1885,7 @@
     "name": "gql_comments_chunk",
     "path": "/gql/comments/chunk",
     "method": "GET",
-    "description": "Get comments list by media ID (chunked)",
+    "description": "Get comments for a post (compatibility route for /v2/media/comments)",
     "parameters": [
       {
         "name": "media_id",
@@ -1895,12 +1895,12 @@
       {
         "name": "sort_order",
         "optional": true,
-        "description": "Sorting mode. Allowed: recent, popular"
+        "description": "Legacy parameter accepted for compatibility. Results use upstream ordering."
       },
       {
         "name": "end_cursor",
         "optional": true,
-        "description": "Cursor for the next page. Use the end_cursor value from the previous response."
+        "description": "Legacy cursor. Omit it for a fresh request. Use /v2/media/comments for current pagination."
       },
       {
         "name": "cache_timeout",
@@ -1914,7 +1914,7 @@
     "name": "gql_comments_threaded_chunk",
     "path": "/gql/comments/threaded/chunk",
     "method": "GET",
-    "description": "Get threaded replies list by comment ID (chunked)",
+    "description": "Get replies to a comment (compatibility route for /v2/media/comments/replies)",
     "parameters": [
       {
         "name": "media_id",
@@ -1929,7 +1929,7 @@
       {
         "name": "end_cursor",
         "optional": true,
-        "description": "Cursor for the next page. Use the end_cursor value from the previous response."
+        "description": "Legacy cursor. Omit it for a fresh request. Use /v2/media/comments/replies for current pagination."
       },
       {
         "name": "cache_timeout",
@@ -2198,12 +2198,65 @@
     "name": "v3_fbsearch_places",
     "path": "/v3/fbsearch/places",
     "method": "GET",
-    "description": "Search places (locations)",
+    "description": "Search Instagram places by name (compatibility route for /v2/location/search)",
     "parameters": [
       {
         "name": "query",
         "optional": false,
         "description": "Search keyword (username or name)."
+      },
+      {
+        "name": "cache_timeout",
+        "optional": true,
+        "description": "Caching is disabled by default. Set a value greater than 0 to enable response caching for the specified number of seconds; repeated requests within this window will be served from cache and will not consume API request quota. Set 0 to keep caching disabled."
+      }
+    ]
+  },
+  {
+    "product": "instagram",
+    "name": "gql_hashtag_medias",
+    "path": "/gql/hashtag/medias",
+    "method": "GET",
+    "description": "Find Instagram posts and Reels ranked by hashtag relevance",
+    "parameters": [
+      {
+        "name": "name",
+        "optional": false,
+        "description": "Hashtag name, optionally prefixed with #."
+      },
+      {
+        "name": "page_id",
+        "optional": true,
+        "description": "Use ig.next_page_id returned by this tool to read the next page."
+      },
+      {
+        "name": "cache_timeout",
+        "optional": true,
+        "description": "Caching is disabled by default. Set a value greater than 0 to enable response caching for the specified number of seconds; repeated requests within this window will be served from cache and will not consume API request quota. Set 0 to keep caching disabled."
+      }
+    ]
+  },
+  {
+    "product": "instagram",
+    "name": "v2_location_search",
+    "path": "/v2/location/search",
+    "method": "GET",
+    "description": "Search Instagram places by name",
+    "parameters": [
+      {
+        "name": "query",
+        "optional": false,
+        "description": "Place name or search text."
+      },
+      {
+        "name": "lat",
+        "optional": true,
+        "description": "Device latitude. Supply with lng."
+      },
+      {
+        "name": "lng",
+        "optional": true,
+        "description": "Device longitude. Supply with lat."
       },
       {
         "name": "cache_timeout",

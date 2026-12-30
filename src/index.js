@@ -84,6 +84,7 @@ export class Instagram extends Client {
   v1_search_users(params={}){return this.request('/v1/search/users',params);}
   v1_search_music(params={}){return this.request('/v1/search/music',params);}
   v1_fbsearch_places(params={}){return this.request('/v1/fbsearch/places',params);}
+  v2_location_search(params={}){return this.request('/v2/location/search',params);}
   v1_fbsearch_topsearch(params={}){return this.request('/v1/fbsearch/topsearch',params);}
   v2_user_by_id(params={}){return this.request('/v2/user/by/id',params);}
   v2_user_by_username(params={}){return this.request('/v2/user/by/username',params);}
@@ -111,6 +112,7 @@ export class Instagram extends Client {
   v2_track_by_id(params={}){return this.request('/v2/track/by/id',params);}
   v2_hashtag_by_name(params={}){return this.request('/v2/hashtag/by/name',params);}
   v2_hashtag_medias_top(params={}){return this.request('/v2/hashtag/medias/top',params);}
+  gql_hashtag_medias(params={}){return this.request('/gql/hashtag/medias',params);}
   v2_hashtag_medias_recent(params={}){return this.request('/v2/hashtag/medias/recent',params);}
   v2_highlight_by_id(params={}){return this.request('/v2/highlight/by/id',params);}
   v2_search_hashtags(params={}){return this.request('/v2/search/hashtags',params);}

@@ -780,3 +780,18 @@ node examples/endpoints/v3_fbsearch_accounts.mjs --help
 node examples/endpoints/v3_fbsearch_places.mjs --help
 ```
 
+## Find Instagram posts and Reels ranked by hashtag relevance
+
+[Open the complete example](endpoints/gql_hashtag_medias.mjs) · `GET /gql/hashtag/medias`
+
+```sh
+node examples/endpoints/gql_hashtag_medias.mjs --help
+```
+
+## Search Instagram places by name
+
+[Open the complete example](endpoints/v2_location_search.mjs) · `GET /v2/location/search`
+
+```sh
+node examples/endpoints/v2_location_search.mjs --help
+```

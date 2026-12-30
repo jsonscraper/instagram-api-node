@@ -54,6 +54,7 @@ export class Instagram extends Client {
  v1_search_users<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v1_search_music<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v1_fbsearch_places<T = unknown>(params?: Params): Promise<T | Uint8Array>;
+ v2_location_search<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v1_fbsearch_topsearch<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v2_user_by_id<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v2_user_by_username<T = unknown>(params?: Params): Promise<T | Uint8Array>;
@@ -81,6 +82,7 @@ export class Instagram extends Client {
  v2_track_by_id<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v2_hashtag_by_name<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v2_hashtag_medias_top<T = unknown>(params?: Params): Promise<T | Uint8Array>;
+ gql_hashtag_medias<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v2_hashtag_medias_recent<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v2_highlight_by_id<T = unknown>(params?: Params): Promise<T | Uint8Array>;
  v2_search_hashtags<T = unknown>(params?: Params): Promise<T | Uint8Array>;

@@ -1,3 +1,10 @@
+# 0.1.3
+
+- Add named methods and runnable examples for `/gql/hashtag/medias` and `/v2/location/search`.
+- Document the current response formats and cursors for the existing search, hashtag, comment and follower methods. Existing SDK methods still call their supported public API URLs.
+
+**Full changelog:** [0.1.2...0.1.3](https://github.com/jsonscraper/instagram-api-node/compare/0.1.2...0.1.3)
+
 # 0.1.2
 
 - Add a prominent MCP launch announcement after the library diagram, with separate mobile/desktop and light/dark variants.
